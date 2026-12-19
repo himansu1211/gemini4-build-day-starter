@@ -10,6 +10,7 @@ Build a small AI agent on **Gemini 4 Hydrogen** with Google's **Agent Developmen
 |---|---|
 | `agents/my_agent` | A blank agent with one tool. Start here if you have your own idea. |
 | `agents/monday_morning` | **Track 1, Monday Morning Agent.** Summarises a GitHub pull request for a reviewer. |
+| `agents/monday_morning_pro` | **Our Build Day Agent (Track 1 Pro).** Deep PR risk & CI analysis, linked issues, static security/hygiene scan, repo-wide Monday triage, full file slicing, and resilient Gemini 4 failover. |
 | `agents/a2a_helper` + `agents/a2a_lead` | **Track 2, Agents That Talk.** The lead agent hands planning to the helper over A2A. |
 | `agents/read_everything` | **Track 3, Read Everything.** Reads the links and PDFs you give it and answers with citations. |
 | `SETUP.md` | **Start here:** the step-by-step setup guide for before Saturday. |
@@ -103,6 +104,9 @@ Gemini 4 Hydrogen is on the **free tier** of the Gemini API, and nothing here ne
 | 3:10 PM | Winners and group photo |
 
 ## Submitting (by 2:30 PM)
+
+- **Team:** Himanshu (`himansu1211`, `moonhk121107@gmail.com`) & Lokesh (`lokeshbhuria.dev@gmail.com`)
+- **Live Cloud Run Agent:** `agents/monday_morning_pro`
 
 One submission per pair, on the submission form:
 
